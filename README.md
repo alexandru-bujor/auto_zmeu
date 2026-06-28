@@ -47,3 +47,11 @@ Open [http://localhost:5173](http://localhost:5173)
 | `/` | Command menu |
 
 Data is saved in your browser (localStorage) for cars status, requests, and payout entries.
+
+## Live demo
+
+After pushing to `master`, GitHub Actions deploys to:
+
+[https://alexandru-bujor.github.io/auto_zmeu/](https://alexandru-bujor.github.io/auto_zmeu/)
+
+Enable GitHub Pages under **Settings → Pages → Build and deployment → Source: GitHub Actions** if the site does not load after the first deploy.
