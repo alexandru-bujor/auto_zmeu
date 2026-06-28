@@ -1,0 +1,234 @@
+.payouts-page {
+  display: flex;
+  flex: 1;
+  gap: var(--spacing-2);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.payouts-page__main {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.payouts-page__summary {
+  border-bottom: 1px solid var(--color-border-light);
+  padding: var(--spacing-3) var(--spacing-4);
+}
+
+.payouts-page__summary-item {
+  align-items: baseline;
+  display: flex;
+  gap: var(--spacing-3);
+}
+
+.payouts-page__summary-label {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.payouts-page__summary-value {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+}
+
+.payouts-page__summary-value--highlight {
+  color: var(--color-accent-orange);
+}
+
+.payouts-page__list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  overflow-y: auto;
+  padding: var(--spacing-3);
+}
+
+.payouts-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  padding: var(--spacing-3);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.payouts-card:hover {
+  border-color: var(--color-border-medium);
+}
+
+.payouts-card--selected {
+  border-color: var(--color-accent-blue);
+  box-shadow: 0 0 0 1px var(--color-accent-blue);
+}
+
+.payouts-card__header {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-3);
+}
+
+.payouts-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.payouts-card__name {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+}
+
+.payouts-card__role {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-xs);
+  margin-top: 2px;
+}
+
+.payouts-card__remaining {
+  text-align: right;
+}
+
+.payouts-card__remaining-label {
+  color: var(--color-text-tertiary);
+  display: block;
+  font-size: var(--font-size-xs);
+}
+
+.payouts-card__remaining-value {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+}
+
+.payouts-card__remaining-value--due {
+  color: var(--color-accent-orange);
+}
+
+.payouts-card__stats {
+  display: grid;
+  gap: var(--spacing-2);
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: var(--spacing-3);
+}
+
+.payouts-card__stat {
+  background: var(--color-bg-primary);
+  border-radius: var(--radius-xs);
+  display: flex;
+  flex-direction: column;
+  font-size: var(--font-size-xs);
+  gap: 2px;
+  padding: var(--spacing-2);
+}
+
+.payouts-card__stat span {
+  color: var(--color-text-tertiary);
+}
+
+.payouts-card__stat strong {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.payouts-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+.payouts-page__history {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: var(--spacing-4);
+  width: 320px;
+}
+
+.payouts-page__history-header {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-4);
+}
+
+.payouts-page__history-header h2 {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+}
+
+.payouts-page__history-sub {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-xs);
+  margin-top: 2px;
+}
+
+.payouts-page__history-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  overflow-y: auto;
+}
+
+.payouts-page__history-empty {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.payouts-entry {
+  border-left: 3px solid var(--color-border-medium);
+  border-radius: var(--radius-xs);
+  padding: var(--spacing-2) var(--spacing-3);
+}
+
+.payouts-entry--earning { border-left-color: var(--color-accent-green); background: var(--color-accent-green-light); }
+.payouts-entry--advance { border-left-color: var(--color-accent-orange); background: var(--color-accent-orange-light); }
+.payouts-entry--payment { border-left-color: var(--color-accent-blue); background: var(--color-accent-blue-light); }
+
+.payouts-entry__top {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.payouts-entry__type {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+}
+
+.payouts-entry__amount {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.payouts-entry__meta {
+  color: var(--color-text-tertiary);
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  gap: 1px;
+}
+
+@media (max-width: 768px) {
+  .payouts-page {
+    flex-direction: column;
+  }
+
+  .payouts-page__history {
+    width: 100%;
+  }
+}

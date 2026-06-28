@@ -1,0 +1,211 @@
+.cars-page__tabs {
+  border-bottom: 1px solid var(--color-border-light);
+  display: flex;
+  gap: var(--spacing-1);
+  padding: 0 var(--spacing-2);
+}
+
+.cars-page__tab {
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  color: var(--color-text-tertiary);
+  display: flex;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  gap: var(--spacing-2);
+  margin-bottom: -1px;
+  padding: var(--spacing-2) var(--spacing-3);
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.cars-page__tab:hover {
+  color: var(--color-text-primary);
+}
+
+.cars-page__tab--active {
+  border-bottom-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+}
+
+.cars-page__tab-count {
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  padding: 1px 6px;
+}
+
+.cars-page__car-name {
+  font-weight: var(--font-weight-medium);
+}
+
+.cars-page__search-banner {
+  align-items: center;
+  background: var(--color-accent-blue-light);
+  border-bottom: 1px solid var(--color-border-light);
+  color: var(--color-accent-blue);
+  display: flex;
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-2);
+  padding: var(--spacing-2) var(--spacing-3);
+}
+
+.cars-page__search-banner span {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.cars-page__search-banner button {
+  align-items: center;
+  border-radius: var(--radius-sm);
+  color: inherit;
+  display: flex;
+  flex-shrink: 0;
+  height: 24px;
+  justify-content: center;
+  opacity: 0.7;
+  width: 24px;
+}
+
+.cars-page__search-banner button:hover {
+  opacity: 1;
+}
+
+.cars-page__history-empty {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+  padding: var(--spacing-2);
+}
+
+.cars-page__history-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  list-style: none;
+}
+
+.history-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.history-card--current {
+  border-color: var(--color-accent-blue);
+}
+
+.history-card--expanded {
+  box-shadow: var(--shadow-sm);
+}
+
+.history-card__header {
+  display: block;
+  padding: var(--spacing-3);
+  text-align: left;
+  transition: background var(--transition-fast);
+  width: 100%;
+}
+
+.history-card__header:hover {
+  background: var(--color-bg-hover);
+}
+
+.history-card__header:active {
+  transform: scale(0.995);
+}
+
+.history-card__header-main {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-2);
+  justify-content: space-between;
+  margin-bottom: var(--spacing-2);
+}
+
+.history-card__header-main strong {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.history-card__header-meta {
+  color: var(--color-text-tertiary);
+  display: flex;
+  font-size: var(--font-size-xs);
+  justify-content: space-between;
+}
+
+.history-card__body {
+  animation: history-expand var(--duration-overlay) var(--ease-smooth) both;
+  border-top: 1px solid var(--color-border-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+  overflow: hidden;
+  padding: var(--spacing-3);
+}
+
+@keyframes history-expand {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.history-card__grid {
+  display: grid;
+  gap: var(--spacing-2);
+  grid-template-columns: 1fr 1fr;
+}
+
+.history-card__grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.history-card__grid span {
+  color: var(--color-text-tertiary);
+  font-size: 11px;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.history-card__grid strong {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+.history-card__notes span {
+  color: var(--color-text-tertiary);
+  display: block;
+  font-size: 11px;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.02em;
+  margin-bottom: var(--spacing-1);
+  text-transform: uppercase;
+}
+
+.history-card__notes p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+}
+
+.history-card__current-label {
+  color: var(--color-accent-blue);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+}
+
+@media (max-width: 480px) {
+  .history-card__grid {
+    grid-template-columns: 1fr;
+  }
+}

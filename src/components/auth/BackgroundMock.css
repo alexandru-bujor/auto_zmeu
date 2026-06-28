@@ -1,0 +1,110 @@
+.bg-mock {
+  display: flex;
+  filter: blur(2px);
+  height: 100%;
+  opacity: 0.6;
+  pointer-events: none;
+  user-select: none;
+}
+
+.bg-mock__sidebar {
+  background: var(--color-bg-sidebar);
+  border-right: 1px solid var(--color-border-light);
+  flex-shrink: 0;
+  width: var(--sidebar-width);
+}
+
+.bg-mock__sidebar-header {
+  padding: var(--spacing-2);
+}
+
+.bg-mock__workspace {
+  align-items: center;
+  display: flex;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  gap: var(--spacing-2);
+  padding: var(--spacing-1) var(--spacing-2);
+}
+
+.bg-mock__sidebar-items {
+  padding: 0 var(--spacing-2);
+}
+
+.bg-mock__sidebar-item {
+  align-items: center;
+  border-radius: var(--radius-sm);
+  display: flex;
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-2);
+  height: 28px;
+  padding: 0 var(--spacing-2);
+}
+
+.bg-mock__sidebar-item--active {
+  background: var(--color-bg-active);
+  font-weight: var(--font-weight-medium);
+}
+
+.bg-mock__main {
+  flex: 1;
+  padding: var(--spacing-2);
+}
+
+.bg-mock__card {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  height: 100%;
+  overflow: hidden;
+}
+
+.bg-mock__view-bar {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-light);
+  display: flex;
+  height: 40px;
+  padding: 0 var(--spacing-3);
+}
+
+.bg-mock__view-title {
+  align-items: center;
+  display: flex;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  gap: var(--spacing-2);
+}
+
+.bg-mock__table-header,
+.bg-mock__table-row {
+  display: flex;
+  height: var(--row-height);
+}
+
+.bg-mock__table-header {
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.bg-mock__table-row {
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.bg-mock__col {
+  align-items: center;
+  border-right: 1px solid var(--color-border-light);
+  display: flex;
+  flex: 1;
+  font-size: var(--font-size-sm);
+  overflow: hidden;
+  padding: 0 var(--spacing-2);
+  white-space: nowrap;
+}
+
+.bg-mock__col--name {
+  flex: 1.5;
+}
+
+.bg-mock__table-header .bg-mock__col {
+  color: var(--color-text-tertiary);
+  font-weight: var(--font-weight-medium);
+}

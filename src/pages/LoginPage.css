@@ -1,0 +1,109 @@
+.login-page {
+  height: 100dvh;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.login-page__overlay {
+  align-items: center;
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  position: absolute;
+  z-index: 10;
+}
+
+.login-page__modal {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  max-width: 400px;
+  padding: var(--spacing-8);
+  width: 100%;
+}
+
+.login-page__logo {
+  border-radius: var(--radius-md);
+  display: block;
+  height: 56px;
+  margin-bottom: var(--spacing-4);
+  object-fit: cover;
+  width: 56px;
+}
+
+.login-page__title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: var(--spacing-1);
+}
+
+.login-page__subtitle {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--spacing-6);
+}
+
+.login-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.login-page__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.login-page__field label {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.login-page__field input {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  height: 36px;
+  padding: 0 var(--spacing-3);
+  transition: border-color var(--transition-fast);
+  width: 100%;
+}
+
+.login-page__field input:focus {
+  border-color: var(--color-border-strong);
+  outline: none;
+}
+
+.login-page__field input::placeholder {
+  color: var(--color-text-placeholder);
+}
+
+.login-page__error {
+  color: #dc2626;
+  font-size: var(--font-size-sm);
+}
+
+.login-page__submit {
+  height: 36px !important;
+  width: 100%;
+}
+
+.login-page__hint {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-xs);
+  margin-top: var(--spacing-4);
+  text-align: center;
+}
+
+.login-page__hint code {
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-xs);
+  font-size: 11px;
+  padding: 1px 4px;
+}

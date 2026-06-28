@@ -1,0 +1,30 @@
+.app-layout {
+  background: var(--color-bg-page);
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow: hidden;
+  width: 100%;
+}
+
+.app-layout__body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+
+.app-layout__main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  padding: var(--spacing-2);
+}
+
+@media (max-width: 768px) {
+  .app-layout__main {
+    padding: var(--spacing-2) var(--spacing-2) calc(var(--bottom-nav-height) + var(--spacing-2) + env(safe-area-inset-bottom, 0px));
+  }
+}
